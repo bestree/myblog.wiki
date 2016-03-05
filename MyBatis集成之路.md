@@ -1,2 +1,4 @@
 # Mybatis简介
 Mybatis是一个由java语言编写的数据库持久层框架，与hibernate类似，不同之处，Mybatis更简单，容易入门。Mybatis刚开始叫ibatis为apache的项目，现在由google code进行维护和开发。
+
+2016年2月第一次接触到Mybatis，是由于新加入的项目中要求从spring template切换到MyBatis。其实我本身接触spring template也是在1月份刚加入该组后参与模块优化时。使用template时，调用template提供的接口，在代码中传入对应的sql语句，然后在结果集回调接口中代码实现结果集字段和程序中实体字段的映射。刚开始写感觉还可以，写的多了以后，感觉这块映射逻辑完全可以提取出来作为通用模块来做。切换到Mybatis之后，Mybatis负责该映射功能，在Mybatis的映射文件中配置或者使用generator工具生成映射配置文件。
