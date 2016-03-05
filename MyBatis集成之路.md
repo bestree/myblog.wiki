@@ -1,2 +1,2 @@
 # Mybatis简介
-Mybatis是一个由java语言编写的数据库持久层框架，与hibernate类似，不同之处，Mybatis更简单，容易入门。
+Mybatis是一个由java语言编写的数据库持久层框架，与hibernate类似，不同之处，Mybatis更简单，容易入门。Mybatis刚开始叫ibatis为apache的项目，现在由google code进行维护和开发。
