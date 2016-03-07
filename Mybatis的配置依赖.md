@@ -38,3 +38,7 @@
             </plugin>
         </plugins>
     </build>
+
+maven命令行为
+
+mybatis-generator:generate -e
