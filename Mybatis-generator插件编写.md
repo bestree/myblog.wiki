@@ -61,8 +61,7 @@ generator插件编写可以参考 http://mbg.cndocs.tk/reference/plugins.html
 	    }
     }
 
-
-    创建maven工程包含上面的类，同时在配置mybatis generator插件的工程中加上这个工程做为插件依赖。在generatorConfig.xml中配置
+创建maven工程包含上面的类，同时在配置mybatis generator插件的工程中加上这个工程做为插件依赖。在generatorConfig.xml中配置  
     <plugin type="bestree.mybatis.MyBatisRenameMapper2DaoPlugin">
             <property name="searchString" value="Mapper"/>
             <property name="replaceString" value="Dao"/>
