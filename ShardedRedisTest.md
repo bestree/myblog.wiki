@@ -1,11 +1,11 @@
 ```
     public static void main(String[] args) {
         List<JedisShardInfo> shards = new ArrayList<JedisShardInfo>(2);
-        JedisShardInfo shard1 = new JedisShardInfo("192.168.6.140", 6379);
+        JedisShardInfo shard1 = new JedisShardInfo("host1", 6379);
         shards.add(shard1);
-        JedisShardInfo shard2 = new JedisShardInfo("192.168.6.141", 6379);
+        JedisShardInfo shard2 = new JedisShardInfo("host2", 6379);
         shards.add(shard2);
-        JedisShardInfo shard3 = new JedisShardInfo("192.168.6.142", 6379);
+        JedisShardInfo shard3 = new JedisShardInfo("host3", 6379);
         shards.add(shard3);
         ShardedJedis shardedJedis = new ShardedJedis(shards);
         try {
